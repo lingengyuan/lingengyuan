@@ -1,44 +1,28 @@
 ## Hugh Lin · 林耿塬
 
-> Building practical AI tools, local LLM experiments, and small developer utilities.
+I build tools for AI-assisted development and knowledge management. I also reproduce language-model research on Apple Silicon, with code, experiment logs, and results.
 
-Software engineer interested in **AI developer tooling**, **agent skills**, and **local-first AI on Apple Silicon**. I like turning recurring workflow friction into tools, then testing the ideas on real hardware instead of stopping at demos.
+### Tools and workflows
 
-Most of my public work is around Go/Python tooling, local LLM training and inference, reproducible experiments, and agent workflows.
+| Project | What it does |
+| --- | --- |
+| [my-skills](https://github.com/lingengyuan/my-skills) | Agent skills for technical writing, Obsidian, Git, and Mermaid diagrams. |
+| [x-algorithm-simulator](https://github.com/lingengyuan/x-algorithm-simulator) | An interactive simulator of X's public recommendation pipeline, using local fixtures. |
 
----
+### Local LLM experiments
 
-### 🚀 Featured projects
+| Project | What I explore |
+| --- | --- |
+| [gpt2-from-scratch](https://github.com/lingengyuan/gpt2-from-scratch) | GPT-2 training, LoRA, evaluation, and inference on an M5 MacBook Air. |
+| [qjl-mlx](https://github.com/lingengyuan/qjl-mlx) | QJL and TurboQuant KV-cache quantization with MLX and PyTorch reference checks. |
+| [minimind-autoresearch](https://github.com/lingengyuan/minimind-autoresearch) | Training and evaluation experiments for a 26M Chinese language model. |
 
-**[skillctl](https://github.com/lingengyuan/skillctl)** — Cross-platform Go CLI for discovering, checking, diagnosing, and safely updating AI skills. Supports multiple skill roots and update providers while protecting local modifications and ambiguous installs.
+### Open-source contributions
 
-**[my-skills](https://github.com/lingengyuan/my-skills)** — Reusable Claude/Codex skill engineering workspace covering Obsidian workflows, WeChat archiving/publishing, Git automation, documentation maintenance, and local tooling.
+I contribute fixes to [Pele](https://github.com/obsidianmd/pele), a Mermaid-to-SVG renderer. One [merged fix](https://github.com/obsidianmd/pele/pull/40) preserves HTML emphasis across line breaks in diagram labels.
 
-**[gpt2-from-scratch](https://github.com/lingengyuan/gpt2-from-scratch)** — Rebuilt GPT-2 Small (124M) end-to-end on a MacBook Air M5, including pre-training, LoRA, evaluation, MLX migration, optimizer comparisons, and KV-cache quantization. No cloud GPUs.
+### Main tools
 
-**[qjl-mlx](https://github.com/lingengyuan/qjl-mlx)** — MLX / Apple Silicon implementation of QJL and TurboQuant, parity-checked against the PyTorch reference and integrated into real LLM inference experiments.
+`Python` · `TypeScript` · `MLX` · `PyTorch`
 
-**[minimind-autoresearch](https://github.com/lingengyuan/minimind-autoresearch)** — Automated training experiments on a 26M Chinese LLM using a MacBook Air M5, covering hyperparameter search, pre-training, SFT, DPO, and evaluation.
-
----
-
-### 🔭 Areas I keep exploring
-
-- AI skills, coding agents, and reusable agent workflows
-- Local LLM training and inference on Apple Silicon
-- Small, dependable developer tools in Go and Python
-- Reproducing research papers and validating them with measurable experiments
-
----
-
-### 🧰 Main tools
-
-`Go` · `Python` · `SQL` · `Git` · `MLX` · `PyTorch`
-
----
-
-### 📫 Contact
-
-The easiest way to reach me is through GitHub issues or discussions on the relevant repository.
-
-<sub>Build small things that remove real friction. Measure the parts that are easy to hand-wave.</sub>
+For project questions, please open an issue in the relevant repository.

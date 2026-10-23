@@ -19,7 +19,7 @@ I build tools for AI-assisted development and knowledge management. I also repro
 
 ### Open-source contributions
 
-I contribute fixes to [Pele](https://github.com/obsidianmd/pele), a Mermaid-to-SVG renderer. One [merged fix](https://github.com/obsidianmd/pele/pull/40) preserves HTML emphasis across line breaks in diagram labels.
+I contribute fixes to [Pele](https://github.com/obsidianmd/pele), a Mermaid-to-SVG renderer.
 
 ### Main tools
 

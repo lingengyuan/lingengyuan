@@ -6,6 +6,7 @@ I build developer tools and agent workflows, and run reproducible language-model
 
 | Project | Focus |
 | --- | --- |
+| [model-speed-lab](https://github.com/lingengyuan/model-speed-lab) | Local LLM inference speed optimization benchmarks and reproducible recipes on Apple Silicon (M5 + MLX / DFlash 2). |
 | [tfm-quant-mlx](https://github.com/lingengyuan/tfm-quant-mlx) | TimesFM 3.0 on MLX: weight quantization, long-context KV compression, and reproducible benchmarks. |
 | [qjl-mlx](https://github.com/lingengyuan/qjl-mlx) | QJL and TurboQuant KV-cache quantization with MLX and PyTorch reference checks. |
 | [minimind-autoresearch](https://github.com/lingengyuan/minimind-autoresearch) | Training and evaluation experiments for a 26M Chinese language model on Apple Silicon. |
@@ -20,6 +21,7 @@ I build developer tools and agent workflows, and run reproducible language-model
 | [x-algorithm-simulator](https://github.com/lingengyuan/x-algorithm-simulator) | Interactive simulator of X's public recommendation pipeline using local fixtures. |
 | [ascii-image-studio](https://github.com/lingengyuan/ascii-image-studio) | Terminal-style ASCII art generator from images, written in Rust. |
 | [rex-docs-zh](https://github.com/lingengyuan/rex-docs-zh) | Unofficial Chinese community translation of the Rex documentation. |
+| [noel-christmas-tree](https://github.com/lingengyuan/noel-christmas-tree) | Pure-code 3D interactive Christmas tree built with Three.js and GLSL. |
 
 ### Open-Source Contributions
 
